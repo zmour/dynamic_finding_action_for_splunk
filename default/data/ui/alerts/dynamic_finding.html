@@ -1,0 +1,26 @@
+<form class="form-horizontal form-complex">
+  <div class="control-group"><label class="control-label" for="df_title">Title</label>
+    <div class="controls"><input type="text" class="input-xlarge" name="action.dynamic_finding.param.title" id="df_title"/>
+    <span class="help-block">Use $result.field$ tokens, e.g. Suspicious login for $result.user$</span></div></div>
+  <div class="control-group"><label class="control-label" for="df_status">Status</label>
+    <div class="controls"><input type="text" name="action.dynamic_finding.param.status" id="df_status"/>
+    <span class="help-block">Status number, or a result field holding it</span></div></div>
+  <div class="control-group"><label class="control-label" for="df_urg">Urgency field</label>
+    <div class="controls"><input type="text" name="action.dynamic_finding.param.urgency_field" id="df_urg"/></div></div>
+  <div class="control-group"><label class="control-label" for="df_owner">Owner</label>
+    <div class="controls"><input type="text" name="action.dynamic_finding.param.owner" id="df_owner"/></div></div>
+  <div class="control-group"><label class="control-label" for="df_next">Next steps</label>
+    <div class="controls"><textarea name="action.dynamic_finding.param.next_steps" id="df_next"></textarea></div></div>
+  <div class="control-group"><label class="control-label" for="df_mitre">MITRE techniques</label>
+    <div class="controls"><input type="text" name="action.dynamic_finding.param.mitre" id="df_mitre"/></div></div>
+  <div class="control-group"><label class="control-label" for="df_group">Group by</label>
+    <div class="controls"><input type="text" name="action.dynamic_finding.param.group_by" id="df_group"/></div></div>
+  <div class="control-group"><label class="control-label" for="df_cf">Create only when field</label>
+    <div class="controls"><input type="text" name="action.dynamic_finding.param.condition_field" id="df_cf"/>
+    <input type="text" name="action.dynamic_finding.param.condition_value" placeholder="equals value"/>
+    <span class="help-block">Otherwise a risk event is written instead</span></div></div>
+  <div class="control-group"><label class="control-label" for="df_ro">Risk object field / type / score</label>
+    <div class="controls"><input type="text" name="action.dynamic_finding.param.risk_object_field" id="df_ro"/>
+    <input type="text" name="action.dynamic_finding.param.risk_object_type"/>
+    <input type="text" name="action.dynamic_finding.param.risk_score"/></div></div>
+</form>

@@ -1,0 +1,5 @@
+<nav search_view="search" color="#FB7185">
+  <view name="overview" default="true" />
+  <view name="guide" />
+  <view name="search" />
+</nav>
